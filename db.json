@@ -1,0 +1,36 @@
+{
+  "movies": [
+    {
+      "title": "The Matrix Resurrectionss",
+      "description": "\"Return to the reality-bending universe where Neo must choose to follow the white rabbit once more.\"",
+      "releaseYear": "2023",
+      "genre": "\"Sci-Fi",
+      "duration": "148",
+      "rating": "4.2",
+      "imageUrl": "https://images.unsplash.com/photo-1635805737707-575885ab0820?w=400&h=600&fit=crop",
+      "id": "035f",
+      "isUpcoming": false
+    },
+    {
+      "id": "6589",
+      "title": "The Flash",
+      "description": "Barry Allen travels back in time to prevent his mother's murder, altering the future",
+      "releaseYear": "2023",
+      "genre": "Superhero",
+      "duration": "144",
+      "rating": "4.3",
+      "imageUrl": "https://images.unsplash.com/photo-1534447677768-be436bb09401?w=400&h=600&fit=crop"
+    },
+    {
+      "id": "34f8",
+      "title": "Indiana Jones and the Dial of Destiny",
+      "description": "\"Indiana Jones returns for one last epic adventure against time\"",
+      "releaseYear": 2025,
+      "genre": "Adventure",
+      "duration": "154",
+      "rating": "3.2",
+      "imageUrl": "https://images.unsplash.com/photo-1635805737707-575885ab0820?w=400&h=600&fit=crop"
+    }
+  ],
+  "upcomingMovies": []
+}
